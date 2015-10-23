@@ -1,4 +1,4 @@
-**Creating packages in Meteor**  
+# Creating packages in Meteor 
 Reference http://www.webtempest.com/meteor-js-packages-tutorial  
 In the app root directory, create a folder named package  
 `cd package `  
