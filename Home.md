@@ -1,7 +1,8 @@
 Welcome to the **Add** wiki!
 
 **Adding Version number for Meteor application**  
-Include a file version.js with `version = "your version number"` Example : `version = "1.0.1"`  
+Include a file version.js with `version = "your version number"`   
+Example : `version = "1.0.1"`  
 
 **Creating packages in Meteor**
 
